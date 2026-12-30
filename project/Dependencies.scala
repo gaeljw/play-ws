@@ -8,7 +8,7 @@ object Dependencies {
   val scala213Version   = "2.13.18"
   val scala33LTSVersion = "3.3.9"
   val scala39LTSVersion = "3.9.0"
-  val scala3NextVersion = "3.10.0-RC3"
+  val scala3NextVersion = "3.10.1"
 
   val publishedScalaVersions = Seq(scala213Version, scala33LTSVersion)
 
@@ -21,18 +21,18 @@ object Dependencies {
 
   def resolveScalaVersion(version: String): String = scalaVersionAliases.getOrElse(version, version)
 
-  val logback = Seq("ch.qos.logback" % "logback-core" % "1.6.5")
+  val logback = Seq("ch.qos.logback" % "logback-core" % "1.6.10")
 
   val assertj = Seq("org.assertj" % "assertj-core" % "3.27.7")
 
-  val awaitility = Seq("org.awaitility" % "awaitility" % "4.3.0")
+  val awaitility = Seq("org.awaitility" % "awaitility" % "4.4.1")
 
   val specsVersion = "4.23.0"
   val specsBuild   = Seq(
     "specs2-core",
   ).map("org.specs2" %% _ % specsVersion)
 
-  val mockito = Seq("org.mockito" % "mockito-core" % "5.24.0")
+  val mockito = Seq("org.mockito" % "mockito-core" % "5.25.0")
 
   val slf4jtest = Seq("uk.org.lidalia" % "slf4j-test" % "1.2.0")
 
@@ -50,13 +50,13 @@ object Dependencies {
 
   val oauth = Seq("oauth.signpost" % "signpost-core" % "2.1.1")
 
-  val cachecontrol = Seq("org.playframework" %% "cachecontrol" % "3.1.0-M3+2-5a8b88cf-SNAPSHOT")
+  val cachecontrol = Seq("org.playframework" %% "cachecontrol" % "3.1.0-M3+31-3d25a064-SNAPSHOT")
 
-  val asyncHttpClient = Seq("org.asynchttpclient" % "async-http-client" % "3.0.14")
+  val asyncHttpClient = Seq("org.asynchttpclient" % "async-http-client" % "3.0.15")
 
   // Keep in sync with the Netty version tested by the AHC version above. Netty
   // is bundled into Play WS's shaded AHC jar, so applications cannot override it.
-  val nettyVersion   = "4.2.19.Final"
+  val nettyVersion   = "4.2.22.Final"
   val nettyOverrides = Seq(
     "netty-buffer",
     "netty-codec-base",
@@ -74,7 +74,7 @@ object Dependencies {
     "netty-transport-native-unix-common"
   ).map("io.netty" % _ % nettyVersion)
 
-  val pekkoVersion = "2.0.0-M4"
+  val pekkoVersion = "2.0.0"
 
   val pekkoStreams = Seq("org.apache.pekko" %% "pekko-stream" % pekkoVersion)
 
